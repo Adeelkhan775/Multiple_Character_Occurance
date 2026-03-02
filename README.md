@@ -1,5 +1,21 @@
 # Multiple_Character_Occurance
 
+
+
+General strps of code
+First take the input from the user
+create the fucntion which takes the input MAP colletcion
+First check that input string is empty 
+if the string has value then
+check the characte already exists in the MAP
+if character not present add the character and then update the count to 1
+if character already present then get the count of that character
+Update the count against the charater
+At the end return the MAP havind character with respect count
+
+
+
+
 Here is the code
 package Exercise;
 
